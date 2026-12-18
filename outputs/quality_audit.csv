@@ -1,0 +1,6 @@
+check,failed_rows
+missing_primary_key,0
+duplicate_primary_key,1
+invalid_date,0
+unknown_foreign_key,1
+rule_negative_or_missing_amount,0

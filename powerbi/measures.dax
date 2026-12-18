@@ -1,0 +1,6 @@
+// Create each measure separately in the Fact table.
+Total Revenue = SUM(Fact[revenue])
+Gross Profit = SUM(Fact[profit])
+Gross Margin % = DIVIDE([Gross Profit], [Total Revenue])
+Orders = DISTINCTCOUNT(Fact[order_id])
+Customers = DISTINCTCOUNT(Fact[customer_id])
